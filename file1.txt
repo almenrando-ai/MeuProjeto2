@@ -2,3 +2,4 @@ oi mundo
 adicionando texto
 adicionando texto
 adicionando texto
+nova linha master
